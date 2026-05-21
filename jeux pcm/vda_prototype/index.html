@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VDA — Les Voies de l'Âme</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <section id="screen-home" class="screen active">
+      <div class="mist"></div>
+      <div class="card hero-card">
+        <p class="eyebrow">VDA</p>
+        <h1>Les Voies de l'Âme</h1>
+        <p class="subtitle">Une expérience interactive où tes choix révèlent ta voie, ta marque et ton personnage intérieur.</p>
+        <p class="note">Aucune voie n'est bonne ou mauvaise. Plus tu es honnête, plus ton personnage sera juste.</p>
+        <button class="primary" id="startBtn">Commencer l'Éveil</button>
+      </div>
+    </section>
+
+    <section id="screen-trial" class="screen">
+      <div class="topbar">
+        <span id="progressText">Épreuve 1 / 30</span>
+        <div class="progress"><div id="progressFill"></div></div>
+      </div>
+      <div class="trial-card card">
+        <p class="eyebrow" id="trialLabel">Épreuve</p>
+        <h2 id="trialTitle"></h2>
+        <p id="trialSituation"></p>
+      </div>
+      <div class="doors" id="doors"></div>
+    </section>
+
+    <section id="screen-transition" class="screen">
+      <div class="portal opening"></div>
+      <p id="transitionText">La voie s'ouvre...</p>
+    </section>
+
+
+    <section id="screen-choice" class="screen">
+      <div class="card hero-card">
+        <p class="eyebrow">Croisée des voies</p>
+        <h2>Ton âme commence à prendre forme</h2>
+        <p id="choiceHint" class="meta"></p>
+        <p id="choiceText" class="subtitle"></p>
+        <button class="primary" id="revealNowBtn">Révéler maintenant</button>
+        <button class="ghost" id="continueBtn">Continuer jusqu'à 30</button>
+      </div>
+    </section>
+
+    <section id="screen-result" class="screen">
+      <div class="card result-card">
+        <p class="eyebrow">Révélation</p>
+        <h2>Ton âme a choisi sa voie</h2>
+        <div class="sigil" id="resultSigil"></div>
+        <p id="resultMeta" class="meta"></p>
+        <h1 id="resultName"></h1>
+        <p id="resultDesc" class="subtitle"></p>
+        <div class="result-grid">
+          <div><b>Voie</b><span id="mainPath"></span></div>
+          <div><b>Marque</b><span id="secondPath"></span></div>
+          <div><b>Force</b><span id="forceText"></span></div>
+          <div><b>Piège</b><span id="trapText"></span></div>
+          <div><b>Évolution</b><span id="evolutionText"></span></div>
+        </div>
+        <button class="primary" id="forgeBtn">Aller voir le Forgeron</button>
+        <button class="ghost" id="restartBtn">Recommencer l'Éveil</button>
+      </div>
+    </section>
+
+    <section id="screen-forge" class="screen">
+      <div class="forge-fire"></div>
+      <div class="card forge-card">
+        <p class="eyebrow">Le Forgeron</p>
+        <h1>Ta voie n'est que le commencement.</h1>
+        <p class="subtitle">Le Forgeron ne révèle pas ta blessure. Il forge ton arme : ta manière naturelle d'aimer, de penser, de communiquer et de survivre.</p>
+        <div class="locked-box">
+          <h3>Prochaine couche : l'Arme Intérieure</h3>
+          <p>Base PCM = arme principale. Phase actuelle = état de l'arme. Besoins nourris = puissance. Stress = arme corrompue.</p>
+        </div>
+        <button class="primary" id="backHomeBtn">Retour accueil</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
